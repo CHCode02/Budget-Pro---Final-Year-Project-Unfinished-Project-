@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <shape>
+            <solid android:color="@color/white" />
+            <stroke
+                android:width="1dp"
+                android:color="@color/budget_pro_teal" />
+            <corners android:radius="14dp" />
+        </shape>
+    </item>
+
+    <item
+        android:gravity="end|center_vertical"
+        android:right="14dp">
+        <vector
+            android:width="24dp"
+            android:height="24dp"
+            android:viewportWidth="24"
+            android:viewportHeight="24">
+            <path
+                android:fillColor="@color/budget_pro_navy"
+                android:pathData="M7,10 L12,15 L17,10 Z" />
+        </vector>
+    </item>
+
+</layer-list>
